@@ -1,6 +1,6 @@
 {
   "_readme": "News archive for FootballSG. Append to items[]; never rewrite history. Every item needs a real source URL — an unsourced item must not ship. Dates must come from the article body, not a listing page: FAS listing pages mis-attribute dates. `time` is optional and Asia/Singapore — state it only when the source does; never invent one. Validated by checks/news-audit.mjs on every push.",
-  "updated": "2026-07-27",
+  "updated": "2026-11-30",
   "tz": "Asia/Singapore",
   "categories": [
     { "id": "fees", "label": "Fees & clubs", "desc": "Fee changes, programmes, venues, closures", "v": "--c3" },
@@ -10,6 +10,16 @@
     { "id": "intl", "label": "International", "desc": "Major results, tournaments, transfers", "v": "--c5" }
   ],
   "items": [
+    {
+      "id": "2026-11-26-spl-matchweek-8-sailors-tampines-level",
+      "date": "2026-11-26",
+      "cat": "spl",
+      "title": "Sailors and Tampines level on 16 points entering last SPL round before the winter break",
+      "summary": "Lion City Sailors and Tampines Rovers go into Matchweek 8 — the final round of the Singapore Premier League before the competition breaks until 22 January 2027 — level on 16 points from six games, with the Sailors ahead on goal difference (+22 to +15). The round runs 27–29 November: Young Lions host Lion City Sailors on Sunday 29 November (7.30pm, Jalan Besar Stadium) while Tampines Rovers host FC Jurong at the same time at Our Tampines Hub, and Balestier Khalsa face Hougang United at Bishan Stadium on Saturday 28 November.",
+      "src": "https://littlebigreddot.com/spl-matchweek-8-preview-sailors-tampines-last-round-before-break-2026/",
+      "clubs": ["lcs", "tmp", "fcj", "bal", "hgfc"],
+      "status": "confirmed"
+    },
     {
       "id": "2026-07-20-lions-25-man-squad-hyundai-cup",
       "date": "2026-07-20",
