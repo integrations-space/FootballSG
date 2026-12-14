@@ -1,6 +1,6 @@
 {
   "_readme": "News archive for FootballSG. Append to items[]; never rewrite history. Every item needs a real source URL — an unsourced item must not ship. Dates must come from the article body, not a listing page: FAS listing pages mis-attribute dates. `time` is optional and Asia/Singapore — state it only when the source does; never invent one. Validated by checks/news-audit.mjs on every push.",
-  "updated": "2026-07-27",
+  "updated": "2026-12-14",
   "tz": "Asia/Singapore",
   "categories": [
     { "id": "fees", "label": "Fees & clubs", "desc": "Fee changes, programmes, venues, closures", "v": "--c3" },
@@ -10,6 +10,15 @@
     { "id": "intl", "label": "International", "desc": "Major results, tournaments, transfers", "v": "--c5" }
   ],
   "items": [
+    {
+      "id": "2026-12-07-lions-december-training-camp",
+      "date": "2026-12-07",
+      "cat": "spl",
+      "title": "Lions begin nine-day camp under Gavin Lee, four uncapped players called up",
+      "summary": "Head coach Gavin Lee named a 31-man squad for a centralised training camp running 7-15 December, four of them uncapped at senior level; no Lion City Sailors player was included, and the youngest call-ups are Young Lions duo Andy Reefqy and Nathan Mao (both born 2008). Lee framed the camp as a bridge between the November friendly window and the March 2027 World Cup qualifiers. Not a youth-academy story, but the clearest FAS-linked news inside this week's window.",
+      "src": "https://littlebigreddot.com/singapore-lions-december-2026-training-camp-gavin-lee-31-man-squad/",
+      "status": "confirmed"
+    },
     {
       "id": "2026-07-20-lions-25-man-squad-hyundai-cup",
       "date": "2026-07-20",
